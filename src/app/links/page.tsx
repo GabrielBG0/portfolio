@@ -28,7 +28,7 @@ const links: { label: string; value: string; href: string }[] = [
   },
   {
     label: "Portfolio",
-    value: "gabrielbg.dev",
+    value: "gabrielbg.com.br",
     href: "/",
   },
   {
